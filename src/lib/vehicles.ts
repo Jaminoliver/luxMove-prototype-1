@@ -23,7 +23,11 @@ export const vehicles: Vehicle[] = [
     highlights: ['Ambient Lighting', 'Air-Balance Package', 'Magic Body Control'],
     isArmored: false,
     hasChauffeur: true,
-    images: ['https://picsum.photos/600/400?random=1', 'https://picsum.photos/600/400?random=2', 'https://picsum.photos/600/400?random=3'],
+    images: [
+      'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1628525257916-434388335470?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1590369145248-02862e337142?q=80&w=800&h=600&fit=crop',
+    ],
     specs: [
       { label: 'Engine', value: '3.0L V6 Turbo' },
       { label: 'Horsepower', value: '362 hp' },
@@ -43,7 +47,11 @@ export const vehicles: Vehicle[] = [
     highlights: ['Pixel LED headlights', 'Meridian™ Sound System', 'Panoramic Roof'],
     isArmored: true,
     hasChauffeur: true,
-    images: ['https://picsum.photos/600/400?random=4', 'https://picsum.photos/600/400?random=5', 'https://picsum.photos/600/400?random=6'],
+    images: [
+      'https://images.unsplash.com/photo-1580273916550-4284d72d2482?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1605634591461-1008ce1d389a?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1616421233882-14a7131804b5?q=80&w=800&h=600&fit=crop',
+    ],
     specs: [
       { label: 'Engine', value: '5.0L V8 Supercharged' },
       { label: 'Horsepower', value: '518 hp' },
@@ -63,7 +71,11 @@ export const vehicles: Vehicle[] = [
     highlights: ['OLED Display', 'AKG Studio Sound System', 'Super Cruise™'],
     isArmored: false,
     hasChauffeur: true,
-    images: ['https://picsum.photos/600/400?random=7', 'https://picsum.photos/600/400?random=8', 'https://picsum.photos/600/400?random=9'],
+    images: [
+      'https://images.unsplash.com/photo-1629450640484-add50a2e3796?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1626510468923-286873c3b0b7?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1626510468846-5ac2b426034e?q=80&w=800&h=600&fit=crop'
+    ],
     specs: [
       { label: 'Engine', value: '6.2L V8' },
       { label: 'Horsepower', value: '420 hp' },
@@ -83,7 +95,11 @@ export const vehicles: Vehicle[] = [
     highlights: ['Starlight Headliner', 'Champagne Cooler', 'The Gallery Dashboard'],
     isArmored: false,
     hasChauffeur: true,
-    images: ['https://picsum.photos/600/400?random=10', 'https://picsum.photos/600/400?random=11', 'https://picsum.photos/600/400?random=12'],
+    images: [
+      'https://images.unsplash.com/photo-1601288496920-b46c26886ecd?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1517522532986-53aca5413f98?q=80&w=800&h=600&fit=crop',
+    ],
     specs: [
       { label: 'Engine', value: '6.75L V12' },
       { label: 'Horsepower', value: '563 hp' },
@@ -103,7 +119,11 @@ export const vehicles: Vehicle[] = [
     highlights: ['Custom Interior', 'Onboard Wi-Fi', 'Reclining Captain Chairs'],
     isArmored: true,
     hasChauffeur: true,
-    images: ['https://picsum.photos/600/400?random=13', 'https://picsum.photos/600/400?random=14', 'https://picsum.photos/600/400?random=15'],
+    images: [
+      'https://images.unsplash.com/photo-1599949335605-591a1c36383a?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1631899924976-483a78f23023?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1599949335804-d47f9996d790?q=80&w=800&h=600&fit=crop'
+    ],
     specs: [
       { label: 'Engine', value: '3.0L V6 Diesel' },
       { label: 'Horsepower', value: '188 hp' },
@@ -123,7 +143,11 @@ export const vehicles: Vehicle[] = [
     highlights: ['Panoramic Sky Lounge', 'Bowers & Wilkins Sound', 'Executive Lounge Seating'],
     isArmored: false,
     hasChauffeur: true,
-    images: ['https://picsum.photos/600/400?random=16', 'https://picsum.photos/600/400?random=17', 'https://picsum.photos/600/400?random=18'],
+    images: [
+      'https://images.unsplash.com/photo-1592837985439-3359c2bce564?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=800&h=600&fit=crop',
+      'https://images.unsplash.com/photo-1612780654881-b51959b8c067?q=80&w=800&h=600&fit=crop'
+    ],
     specs: [
       { label: 'Engine', value: '4.4L V8 Twin-Turbo' },
       { label: 'Horsepower', value: '523 hp' },
