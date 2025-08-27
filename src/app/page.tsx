@@ -18,7 +18,7 @@ export default function Home() {
           <div
             className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"
           />
-          <div className="absolute inset-0 bg-[url('https://picsum.photos/1920/1080?random=hero')] bg-cover bg-center opacity-10" data-ai-hint="city skyline night" />
+          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-10" data-ai-hint="luxury car front" />
           <div className="container relative text-center">
             <h1 className="font-headline text-4xl md:text-6xl font-bold tracking-tighter mb-4">
               Luxury, Security, and Peace of Mind.
